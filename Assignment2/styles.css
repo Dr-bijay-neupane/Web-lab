@@ -1,0 +1,94 @@
+/* General styling */
+body {
+    width: 80%;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #102c50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Navigation hover */
+nav a:hover {
+    color: rgb(186, 144, 27);
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid #ddd;
+}
+
+/* About image */
+#about img {
+    border-radius: 50%;
+}
+
+/* Education table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #102c50;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Hobbies and goals */
+.lists {
+    display: flex;
+    line-height: 30px;
+    gap: 30px;
+}
+
+/* Contact form */
+input, select, textarea {
+    padding: 8px;
+}
+
+/* Send button */
+button {
+    background-color: #102c50;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+button:hover {
+    background-color: #244d7a;
+}
+
+/* Footer */
+.footer {
+    background-color: #dce5f0;
+    text-align: center;
+    padding: 10px;
+}
+
